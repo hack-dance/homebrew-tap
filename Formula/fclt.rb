@@ -1,22 +1,22 @@
 class Fclt < Formula
   desc "Build and evolve AI faculties across tools, users, and projects"
   homepage "https://github.com/hack-dance/fclt"
-  version "2.35.2"
+  version "2.35.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hack-dance/fclt/releases/download/v2.35.2/fclt-2.35.2-darwin-arm64"
-      sha256 "50166f90a5836482728096482ff578a65cf7594e8b49aa576b920c1fc1e8dd9e"
+      url "https://github.com/hack-dance/fclt/releases/download/v2.35.3/fclt-2.35.3-darwin-arm64"
+      sha256 "290b89e9ee03628fcd96c0d7c789b07dd5e36a2227b20dac454863bdd2026e60"
     else
-      url "https://github.com/hack-dance/fclt/releases/download/v2.35.2/fclt-2.35.2-darwin-x64"
-      sha256 "3186eb62f575a77ccf64a88f5490b2f1021a4fd029d775d229ff81e9daeaf232"
+      url "https://github.com/hack-dance/fclt/releases/download/v2.35.3/fclt-2.35.3-darwin-x64"
+      sha256 "2fb65da56ee7de426b7a9bab5d4aa2c07df0ad3dec4f313e2e48d741dd2a85ed"
     end
   end
 
   on_linux do
-    url "https://github.com/hack-dance/fclt/releases/download/v2.35.2/fclt-2.35.2-linux-x64"
-    sha256 "ec1886d2a4914a0424bd1bc1ad5557e0fdb8c2512c7050e433ad383450f593a1"
+    url "https://github.com/hack-dance/fclt/releases/download/v2.35.3/fclt-2.35.3-linux-x64"
+    sha256 "26bef14001ea9944db15661812524705697e60e8c83d71ce39ded3fe679aa3e9"
   end
 
   def install
